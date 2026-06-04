@@ -25,7 +25,13 @@
     "react-native-safe-area-context": "~5.7.0",
     "react-native-screens": "4.25.2",
     "react-native-web": "~0.21.0",
-    "react-native-worklets": "0.8.3"
+    "react-native-worklets": "0.8.3",
+    "expo-asset": "~56.0.14",
+    "expo-file-system": "~56.0.7",
+    "expo-gl": "~56.0.5",
+    "expo-modules-core": "~56.0.12",
+    "expo-three": "^7.0.0",
+    "three": "^0.166.0"
   },
   "devDependencies": {
     "@types/react": "~19.2.2",
