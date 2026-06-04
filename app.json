@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "test-app",
-    "slug": "test-app",
+    "name": "expo-three-starter",
+    "slug": "expo-three-starter",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "testapp",
+    "scheme": "expo-three-starter",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
